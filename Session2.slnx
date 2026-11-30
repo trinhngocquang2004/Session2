@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="Homework2.1/Lab2.1.csproj" Id="f6b57eb5-1cd5-4564-8486-14d2d57d9b5b" />
+  <Project Path="Homework2.2/Lab2.2.csproj" Id="ef7e44dd-12de-4bc2-8332-534a7204b00d" />
+  <Project Path="Homework2.3/Lab2.3.csproj" Id="8b63fd37-8634-42de-9477-c396b9a90e7b" />
+  <Project Path="Homework2/Lab2.0.csproj" />
+  <Project Path="Lab2.10/Lab2.10.csproj" Id="195db41a-20cc-4cde-8cf5-f3fd214edeac" />
+  <Project Path="Lab2.11/Lab2.11.csproj" Id="5c97ce7c-3801-4f3d-b92a-079afca59680" />
+  <Project Path="Lab2.12/Lab2.12.csproj" Id="b0366539-5a04-473b-ac1f-93f617b77680" />
+  <Project Path="Lab2.13/Lab2.13.csproj" Id="100ea052-529d-4d90-bb1e-1339003963e8" />
+  <Project Path="Lab2.14/Lab2.14.csproj" Id="82ab6695-0841-4b71-8946-48b74500b6e3" />
+  <Project Path="Lab2.4/Lab2.4.csproj" Id="39f19a8f-1643-4017-a235-d14328240b71" />
+  <Project Path="Lab2.5/Lab2.5.csproj" Id="e99be71d-8214-40a4-b76c-dc3393b74cab" />
+  <Project Path="Lab2.6/Lab2.6.csproj" Id="3730d9b2-d58f-4842-9df4-7a54b0911097" />
+  <Project Path="Lab2.7/Lab2.7.csproj" Id="1abaceab-36b3-48f5-baa8-a0a89c11944e" />
+  <Project Path="Lab2.8/Lab2.8.csproj" Id="3fae8728-1621-444e-bc0d-7746e9813386" />
+  <Project Path="Lab2.9/Lab2.9.csproj" Id="f019bdaa-c2b0-492a-bed3-65a58e2e86c4" />
+</Solution>
